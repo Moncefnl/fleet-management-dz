@@ -1,0 +1,8 @@
+{
+  "name": "system des véhicules",
+  "description": "نظام متكامل لإدارة أسطول المركبات ومتابعة الأعطال والصيانة الدورية مع لوحة إحصائيات تفاعلية باللغة العربية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
